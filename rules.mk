@@ -1,0 +1,4 @@
+OLED_ENABLE = yes
+WPM_ENABLE = yes
+UNICODE_ENABLE = yes
+
